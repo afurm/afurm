@@ -35,4 +35,4 @@ Fintech, SaaS, Web3, and developer-facing products — 10+ years in production.
 
 ## Elsewhere
 
-[andriifurmanets.com](https://www.andriifurmanets.com/) · [X @furmanets](https://x.com/furmanets) · Telegram [«Як вижити розробнику»](https://t.me/dev_survive)
+[andriifurmanets.com](https://www.andriifurmanets.com/) · [X @furmanets](https://x.com/furmanets)
