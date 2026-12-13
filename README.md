@@ -1,13 +1,14 @@
 # Andrii Furmanets
 
-Founder & CEO of [FolioFlux](https://folioflux.com), the AI finance workspace for freelancers, small teams and their accountants. Senior full-stack engineer in Lviv, Ukraine: Rails since 2012, React/Next.js/TypeScript since. Remote worldwide.
+Founder & CEO of [FolioFlux](https://folioflux.com), the AI finance workspace for freelancers paid in more than one currency. Senior full-stack engineer in Lviv, Ukraine: Rails since 2012, React/Next.js/TypeScript since. Remote worldwide.
 
 ## What I build now
 
-- **[FolioFlux](https://folioflux.com)**: AI finance workspace for freelancers, small teams and their accountants. Bank and card exports become a ledger you can verify, five agents handle the monthly close, subscriptions, runway, unusual charges and tax set-aside, and every change waits for your approval. Next.js + Rails 8 API. Free in early access.
-- **[rails-agent-kit](https://github.com/afurm/rails-agent-kit)** — Ruby gem: MCP server + Cursor skills so coding agents get ground truth (schema, routes) for a Rails 8 app.
+- **[FolioFlux](https://folioflux.com)**: every currency in one report. Bank and card exports become a ledger you can verify, five agents handle the monthly close, subscriptions, runway, unusual charges and tax set-aside, and every change waits for your approval. Next.js + Rails 8 API. Free to start, with a paid Pro plan.
+- **[rails-agent-kit](https://github.com/afurm/rails-agent-kit)** — Ruby gem: MCP server + agent skill so coding agents (Cursor, Claude Code, Codex) get ground truth (schema, routes) for a Rails 8 app.
 - **[Draftmora](https://github.com/afurm/draftmora)** — local-first open-source task board + chat + npm CLI; agent proposals with explicit human approval.
 - **[mono-ledger-sync](https://github.com/afurm/mono-ledger-sync)** — local-first Monobank ledger (TypeScript, SQLite, npm).
+- **FolioFlux open source**: [ledger-mcp](https://github.com/folioflux/ledger-mcp) (deterministic, row-cited finance tools over CSV bank exports), [same-answer-twice](https://github.com/folioflux/same-answer-twice) (does your agent give the same answer twice?), [bookkeeping-skills](https://github.com/folioflux/bookkeeping-skills) (agent skills for bookkeeping basics).
 
 Also: production AI workflows (Cursor, n8n, Make); a free Calendly-style booking flow (Google Calendar + Telegram); a minimal SaaS in launch.
 
