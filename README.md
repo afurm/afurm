@@ -1,22 +1,32 @@
 # Andrii Furmanets
 
-Founder & CEO of [FolioFlux](https://folioflux.com), the AI finance workspace for freelancers paid in more than one currency. Senior full-stack engineer in Lviv, Ukraine: Rails since 2012, React/Next.js/TypeScript since. Remote worldwide.
+Founder & CEO of [FolioFlux](https://folioflux.com). Senior full-stack engineer in Lviv, Ukraine: Rails since 2012, then React, Next.js and TypeScript. Remote worldwide.
+
+I build FolioFlux and open-source tools for MCP servers and coding agents.
+
+## Open source I maintain
+
+**MCP servers and agent tooling**
+
+- **[mcp-oauth-checklist](https://github.com/folioflux/mcp-oauth-checklist)**: a checklist and CLI for connecting a remote MCP server with OAuth to ChatGPT, Claude, Codex, VS Code and Cursor.
+- **[ledger-mcp](https://github.com/folioflux/ledger-mcp)**: a local, read-only MCP server with deterministic, row-cited finance tools over your own CSV bank exports.
+- **[rails-agent-kit](https://github.com/afurm/rails-agent-kit)**: a Ruby gem with an MCP server and agent skill that give coding agents the schema and routes of a Rails 8 app.
+- **[same-answer-twice](https://github.com/folioflux/same-answer-twice)**: a CLI and TypeScript library that checks whether an agent gives the same answer to the same question twice.
+- **[bookkeeping-skills](https://github.com/folioflux/bookkeeping-skills)**: small agent skills for bookkeeping basics: reading a bank CSV, citing source rows, reconciling totals and explaining cash flow.
+
+**Other projects**
+
+- **[Draftmora](https://github.com/afurm/draftmora)**: a local-first task board with chat and an npm CLI, where agent proposals wait for your approval.
 
 ## What I build now
 
-- **[FolioFlux](https://folioflux.com)**: every currency in one report. Bank and card exports become a ledger you can verify, five agents handle the monthly close, subscriptions, runway, unusual charges and tax set-aside, and every change waits for your approval. Next.js + Rails 8 API. Free to start, with a paid Pro plan.
-- **[rails-agent-kit](https://github.com/afurm/rails-agent-kit)** — Ruby gem: MCP server + agent skill so coding agents (Cursor, Claude Code, Codex) get ground truth (schema, routes) for a Rails 8 app.
-- **[Draftmora](https://github.com/afurm/draftmora)** — local-first open-source task board + chat + npm CLI; agent proposals with explicit human approval.
-- **[mono-ledger-sync](https://github.com/afurm/mono-ledger-sync)** — local-first Monobank ledger (TypeScript, SQLite, npm).
-- **FolioFlux open source**: [ledger-mcp](https://github.com/folioflux/ledger-mcp) (deterministic, row-cited finance tools over CSV bank exports), [same-answer-twice](https://github.com/folioflux/same-answer-twice) (does your agent give the same answer twice?), [bookkeeping-skills](https://github.com/folioflux/bookkeeping-skills) (agent skills for bookkeeping basics).
+**[FolioFlux](https://folioflux.com)** is for freelancers paid in more than one currency. Upload your statements, see one total and trace every figure to the rows behind it.
 
-Also: production AI workflows (Cursor, n8n, Make); a free Calendly-style booking flow (Google Calendar + Telegram); a minimal SaaS in launch.
+## Contributions
 
-## Open-source (selected merges)
+Contributor to Ruby, Rails and their ecosystem gems. Highlighted in [This Week in Rails (2 Oct 2026)](https://rubyonrails.org/2026/10/2/this-week-in-rails) for [`except_on` validation matching](https://github.com/rails/rails/pull/58876).
 
-Active contributor across Ruby/Rails and ecosystem gems. Highlighted in [This Week in Rails (2 Oct 2026)](https://rubyonrails.org/2026/10/2/this-week-in-rails) for [`except_on` validation matching](https://github.com/rails/rails/pull/58876).
-
-| Project | PR |
+| Project | Merged pull requests |
 | --- | --- |
 | [rails/rails](https://github.com/rails/rails) | [Fix `except_on` error matching](https://github.com/rails/rails/pull/58876) · [Reject malformed hosts](https://github.com/rails/rails/pull/57503) · [Action Mailbox ingress hardening](https://github.com/rails/rails/pull/57495) |
 | [ruby/ruby](https://github.com/ruby/ruby) | [Lazy#zip array conversions](https://github.com/ruby/ruby/pull/19063) |
@@ -30,10 +40,8 @@ More: [merged PRs on rails/rails](https://github.com/rails/rails/pulls?q=is%3Apr
 
 ## Stack
 
-Ruby on Rails · React · Next.js · TypeScript · GraphQL · PostgreSQL/MySQL/SQLite · Node/Fastify · Playwright · MCP / agent tooling
+Ruby on Rails · React · Next.js · TypeScript · GraphQL · PostgreSQL · MySQL · SQLite · Node.js · Playwright · MCP
 
-Fintech, SaaS, Web3, and developer-facing products — 10+ years in production.
+## Contact
 
-## Elsewhere
-
-[andriifurmanets.com](https://www.andriifurmanets.com/) · [X @furmanets](https://x.com/furmanets)
+[folioflux.com](https://folioflux.com) · [LinkedIn](https://www.linkedin.com/in/andrii-furmanets/) · [andriifurmanets.com](https://www.andriifurmanets.com/) · [X @furmanets](https://x.com/furmanets)
